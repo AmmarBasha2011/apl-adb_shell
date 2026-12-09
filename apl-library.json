@@ -1,20 +1,20 @@
 {
-  "name": "adb_shell",
-  "package": "adb-shell",
-  "version": "1.0.0",
-  "title": "مكتبة adb_shell — مكتبة adb_shell للغة APL للغة APL",
-  "description": "مكتبة adb_shell للغة APL. كلمات عربية للغة APL تلف حزمة adb_shell.",
-  "entry": "adb_shell_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "adb-shell"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "adb_shell"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-adb_shell"
+ "name": "adb_shell",
+ "package": "adb-shell",
+ "version": "1.0.0",
+ "title": "مكتبة adb_shell للغة APL",
+ "description": "مكتبة adb_shell للغة APL. كلمات عربية للغة APL تلف حزمة adb_shell.",
+ "entry": "adb_shell_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "adb-shell"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "adb_shell"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-adb_shell"
 }
